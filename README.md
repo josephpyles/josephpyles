@@ -1,16 +1,20 @@
-## Hi there 👋
+# Joseph Pyles
 
-<!--
-**josephpyles/josephpyles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems, endpoint and security engineer with 10+ years in IT. Outside work I rebuild old hardware into useful machines, run a small home lab, and write up how each project went: the plan, the checks, the rollback and the numbers.
 
-Here are some ideas to get you started:
+**Work with:** endpoint management and patching (Intune, Tanium, Workspace ONE), identity (Entra ID, Active Directory), Linux, PowerShell and Bash.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Security work:** alert investigation, incident response, vulnerability management, and compliance (PCI DSS, NIST 800-171).
+
+## Start here
+
+- [homelab-portfolio](https://github.com/josephpyles/homelab-portfolio): sanitized case studies from my home lab and rebuild projects.
+
+## Working on
+
+- A DNS filter built from spare parts (write-up coming)
+- Learning git, Linux internals and Python
+
+## How I work
+
+Plan first. Change one thing at a time. Validate. Keep a way back. Write it down.
